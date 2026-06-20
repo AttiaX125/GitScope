@@ -113,7 +113,29 @@ lib/
 types/
   github.ts                   # All TypeScript interfaces
 ```
+## How the developer score works
 
+Each profile is scored 0–100 across five weighted dimensions:
+
+| Dimension | Weight | Based on |
+|---|---|---|
+| Consistency | 25% | Current streak + longest streak |
+| Impact | 30% | Total stars + original repo count |
+| Diversity | 15% | Number of distinct languages used |
+| Community | 20% | Followers + public repo count |
+| Activity | 10% | Total public repo count |
+
+Grades: `S` (90+) · `A+` (80+) · `A` (70+) · `B+` (60+) · `B` (50+) · `C` (40+) · `D` (below 40)
+
+## Environment variables
+
+| Variable | Required | Description |
+|---|---|---|
+| `GITHUB_TOKEN` | No | Personal access token for 5k req/hour (vs 60 without) |
+
+## License
+
+MIT
 ## Environment variables
 
 | Variable | Required | Description |
